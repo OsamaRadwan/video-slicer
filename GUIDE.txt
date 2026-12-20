@@ -1,0 +1,83 @@
+Video Slicer 1.2.0   |   Windows x64
+
+Extract the entire ZIP and run VideoSlicer.exe. Keep ffmpeg.exe in the
+same folder. No installation or internet connection is needed.
+
+1. Drop one or more videos into the window or click Open videos. In the
+   file picker, hold Ctrl to select several files. Add videos or drop more
+   files to append to the current edit. Open starts a new edit.
+2. Each video starts as a single checked clip. Click a row to switch to
+   that video. Drag the handles to trim it or click an In or Out time.
+   Press S to split at the playhead, including during source playback.
+3. Check the clips you want. Unchecking leaves a clip available for later.
+   The check at the top toggles all clips. The cross removes a row.
+   Use the up and down buttons to reorder the active row.
+4. Press Shift+P to preview the checked clips in order. Leave One video
+   selected, click Export video and choose a new MP4 name. Separate files
+   saves the checked clips individually.
+
+Click the filename above the preview to switch videos. Ctrl+J appends
+another full clip from the current video. Reset restores one full clip
+per imported video. All these edits can be undone.
+
+To remove seconds 4 through 8, split at 4 and 8, remove Clip 02, then
+export one video. Keeping all the pieces in their original order gives
+you the original sequence. Ctrl+Z undoes a change.
+
+The first checked clip sets the output frame. Different shapes fit inside
+it with black bars as needed. Mixed rates keep their original timing.
+When rendering different sources, the app matches audio tracks by number
+and uses 48 kHz stereo. Missing audio becomes silence. An edit of silent
+videos stays silent without an added audio track.
+
+One video uses Auto to copy compatible streams at keyframe cuts. With
+other cuts it encodes H.264 video and AAC audio. Choose Precise to always
+encode, including when you need to cut within an audio packet. Timing is
+limited by picture and sound samples. Review sensitive edits. Long lists
+may need temporary space in the destination folder during export.
+
+For a simple trim or separate files, Fast can include material before
+or after a cut. Clips start on a nearby keyframe, usually the one
+before the selection. The amber time
+in the sidebar indicates a shifted start. If two cuts use the same keyframe,
+choose Precise. Use Precise for sensitive cuts and review the result.
+
+Shortcuts
+  Ctrl+O          Start a new edit with one or more videos
+  Ctrl+Shift+O    Add videos to the current edit
+  Ctrl+J          Add another clip from the current video
+  X               Include or skip the active clip
+  Ctrl+A          Check or uncheck all clips
+  Space           Play or pause the video
+  P               Play the current selection
+  Shift+P         Play checked clips in export order
+  M               Mute the preview only
+  Left / Right    Step by one nominal frame
+  Shift + arrows  Seek five seconds left or right
+  Ctrl+G          Go to time
+  I / O           Set the start / end at the playhead
+  Home / End      Go to the start / end of the clip
+  S               Split at the playhead
+  Ctrl+D          Split every chosen duration
+  Up / Down       Select the previous / next clip
+  Ctrl+Up / Down  Move the selected clip earlier or later
+  Delete          Remove a clip from the list
+  Ctrl+Z / Ctrl+Y Undo / redo
+  + / - / 0       Zoom in / zoom out / fit the whole timeline
+  Wheel           Zoom near the pointer, or scroll the clips list
+  Shift + wheel   Pan the zoomed timeline
+  Ctrl+E          Export checked clips
+  Esc             Close a dialog, pause or cancel export
+  F1              Show the keyboard guide
+
+All processing stays on this computer. Source and existing files stay
+untouched. The clip list holds up to 500 clips. Saved clips are kept
+if an export is cancelled. The clip list lasts for this session only.
+No project files are created. Export before closing the app.
+
+The app uses the first video stream and retains audio tracks supported by
+the output format. Preview uses the first audio track. Subtitle, data,
+attachment and chapter streams are omitted. Fast normally keeps MP4,
+MOV and WebM containers. Other sources export as MKV. Precise uses 8-bit
+H.264, so avoid it if you need to preserve HDR or high bit depth.
+Codec support depends on the embedded FFmpeg build. AV1 is not decoded.

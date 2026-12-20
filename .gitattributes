@@ -1,0 +1,7 @@
+* text=auto
+*.sh text eol=lf
+*.xz binary
+*.gz binary
+*.png binary
+# Preserve upstream notice formatting exactly as shipped in the portable ZIP.
+ThirdPartyNotices.txt -text -whitespace

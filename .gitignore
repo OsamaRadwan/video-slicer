@@ -1,0 +1,35 @@
+# Local builds and generated test data
+/.build/
+/dist/
+/dist-*/
+__pycache__/
+*.py[cod]
+*.log
+
+# Portable and source packages are attached to GitHub Releases.
+*.zip
+/SHA256SUMS.txt
+/third_party/*.tar.xz
+/third_party/*.tar.gz
+
+# Local examples, source footage and exports
+/Examples/
+*.mp4
+*.m4v
+*.mov
+*.mkv
+*.webm
+*.avi
+*.mts
+*.m2ts
+*.wmv
+*.flv
+*.mpg
+*.mpeg
+*.3gp
+*.ogv
+*.ts
+
+# Windows shell metadata
+Thumbs.db
+Desktop.ini
